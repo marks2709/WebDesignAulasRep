@@ -1,0 +1,17 @@
+Para inserir mídias nativas sem depender de plugins externos, o HTML5 usa `<img>` com `src` e `alt` obrigatórios 
+(e `width`/`height` opcionais, mantendo proporção quando só um é definido), `<video>` com atributos como `src`, `controls`, `width` e 
+`poster`, e `<audio>` com `controls` podendo combinar várias `<source>` (como `.mp3` e `.ogg`) além de texto alternativo caso o 
+navegador não suporte. Já a tag `<a>` cria links para páginas, seções ou mídias, podendo envolver texto, títulos ou imagens e usar 
+`target="_blank"` para abrir em nova aba, enquanto `<form>` agrupa campos como `label`, `input` (`text`, `email`, `submit`) e 
+`textarea` para coletar dados com `action` e `method`.
+
+Na organização de dados e estrutura visual, as listas usam `<ol>` (ordenada) ou `<ul>` (não ordenada) com itens em `<li>`, e as tabelas
+seguem a hierarquia `table`, `tr`, `th` (cabeçalho) e `td` (dado), podendo usar `thead` e `tbody` e `border`. 
+Para estilização e agrupamento, `id` identifica um elemento único na página, `class` agrupa vários elementos para reaproveitar 
+estilos no CSS, e `<div>` atua como contêiner genérico sem significado semântico para agrupar blocos.
+
+Principais tags e atributos:
+
+- Imagens e mídias: `img` (`src`, `alt`, `width`, `height`), `video` (`src`, `controls`, `width`, `poster`), `audio` (`controls`, `source` com `src` e `type`)
+- Links e formulários: `a` (`href`, `target`), `form` (`action`, `method`), `label`, `input`, `textarea`
+- Listas, tabelas e agrupamento: `ol`, `ul`, `li`, `table`, `thead`, `tbody`, `tr`, `th`, `td`, `div` com `id` e `class`
