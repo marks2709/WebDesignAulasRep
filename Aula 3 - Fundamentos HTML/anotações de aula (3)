@@ -1,0 +1,18 @@
+HTML é a linguagem de marcação que estrutura o conteúdo das páginas web, trabalhando junto com CSS (aparência) 
+e JavaScript (interatividade). A estrutura básica começa com o `<!DOCTYPE html>` e `<html lang="pt-BR">`, 
+dividindo-se no `<head>` (metadados, charset, título da aba e links de estilo) e no `<body>` (o que aparece na tela para o usuário). 
+
+Com o HTML5, ficou muito mais claro organizar o layout com tags semânticas no lugar de sair usando `div` para tudo.
+Os elementos são formados por tags com atributos que dão informações extras (como `href` em links ou `src` e `alt` em imagens), 
+existindo tags com abertura e fechamento e outras sem fechamento/conteúdo interno, como `<img>` e `<br>`.
+
+Pontos importantes sobre tags e formatação:
+
+- Estrutura semântica: `header` (cabeçalho), `nav` (navegação), `section` (seção temática), 
+`article` (conteúdo independente/reaproveitável), `aside` (conteúdo complementar/barra lateral) e `footer` (rodapé)
+
+- Títulos e parágrafos: `h1` até `h6` definem hierarquia do título principal ao menor subtítulo, enquanto `p` cria blocos de parágrafo
+e `br` faz quebra de linha na mesma linha
+
+- Formatação e boas práticas: `strong` e `em` são indicados para destaque semântico, `sub` e `sup` fazem subscrito/sobrescrito, 
+e tags/atributos antigos como `font`, `center`, `u`, `strike` e `align` são descontinuados no HTML5, devendo dar lugar ao CSS
