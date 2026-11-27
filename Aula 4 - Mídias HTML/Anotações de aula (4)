@@ -1,6 +1,6 @@
 Para inserir mídias nativas sem depender de plugins externos, o HTML5 usa `<img>` com `src` e `alt` obrigatórios 
 (e `width`/`height` opcionais, mantendo proporção quando só um é definido), `<video>` com atributos como `src`, `controls`, `width` e 
-`poster`, e `<audio>` com `controls` podendo combinar várias `<source>` (como `.mp3` e `.ogg`) além de texto alternativo caso o 
+`poster`, e `<audio>` com `controls` podendo combinar várias `<source>` (como `.mp3` e `.ogg`) além de textos alternativos caso o 
 navegador não suporte. Já a tag `<a>` cria links para páginas, seções ou mídias, podendo envolver texto, títulos ou imagens e usar 
 `target="_blank"` para abrir em nova aba, enquanto `<form>` agrupa campos como `label`, `input` (`text`, `email`, `submit`) e 
 `textarea` para coletar dados com `action` e `method`.
