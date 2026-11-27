@@ -1,1 +1,2 @@
-A atividade em questão pedida na aula 8, foi elaborada juntamente ao projeto A&B para a AC2/AF, logo, o JavaScript inserido compreende ao JS elaborado para o site, com diversos exemplos de aplicações úteis e práticas para sites futuros.
+A atividade em questão pedida na aula 8, foi elaborada juntamente ao projeto A&B para a AC2/AF, logo, o JavaScript inserido compreende ao JS elaborado para o
+site, com diversos exemplos de aplicações úteis e práticas para sites futuros.
