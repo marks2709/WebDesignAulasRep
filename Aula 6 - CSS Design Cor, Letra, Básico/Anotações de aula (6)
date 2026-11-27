@@ -1,0 +1,19 @@
+Antes de entrar no conteúdo técnico, foram passadas as regras de negócio do projeto da disciplina: ter pelo menos 5 páginas 
+interligadas por links, 20 mídias, 30 estilizações diferentes, responsividade (desktop, tablet e celular), 10 funcionalidades, 
+menu interativo, 30 commits no GitHub, `README.md` explicando o projeto e deploy feito. Também entrou o papel do benchmarking 
+(analisar concorrentes e referências para pegar boas práticas e evitar erros) e da prototipação (validar visual, 
+fluxo e usabilidade antes de codar, usando ferramentas como Figma, Uizard, Stitch ou plugins como `html.to.design`).
+
+O CSS serve para controlar cores, fontes, espaçamentos, dimensões, alinhamentos e posicionamento usando a sintaxe `seletor 
+{ propriedade: valor }`, trazendo mais organização e padronização do que atributos antigos do HTML. Ele pode ser aplicado de três 
+formas: inline (no atributo `style`, só para testes ou ajustes rápidos), interno (dentro de `<style>` no head, para uma página 
+específica) e externo (em arquivo `.css` separado ligado via `<link>`, que é o mais indicado para manter e reutilizar estilos no site 
+todo).
+
+As classes (`.classe`) reaproveitam o mesmo estilo em vários elementos, enquanto os IDs (`#id`) miram um elemento único e também 
+ajudam em âncoras e JavaScript. Entre as propriedades vistas na aula estão:
+
+- Cores e tipografia: `color`, `background-color`, `font-family`, `font-size` e `text-align`
+- Box model e dimensões: `margin` (espaço externo), `padding` (espaço interno), `border`, `width` e `height`
+- Exibição e posicionamento: `display` (`block`, `inline`, `flex`, etc.), `position` (`static`, `relative`, `absolute`, `fixed`) e 
+`top`, `right`, `bottom`, `left`
