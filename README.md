@@ -20,6 +20,13 @@ Este repositório reúne e organiza tudo o que foi desenvolvido e aprendido dura
 
 Cada aula tem a sua própria pasta, o que facilita acompanhar a evolução do conteúdo, do básico do versionamento até a programação com JavaScript.
 
+| | |
+| --- | --- |
+| 🎓 **Disciplina** | Web Design |
+| 🏫 **Instituição** | Facens |
+| 👨‍🏫 **Professor** | Prof. Me. Deivison S. Takatu |
+| 📅 **Ano** | 2026 |
+
 ---
 
 ## 📚 Conteúdo das aulas
@@ -40,7 +47,7 @@ Cada aula tem a sua própria pasta, o que facilita acompanhar a evolução do co
 ## 🎯 Competências trabalhadas
 
 - **Versionamento:** uso de Git e GitHub para guardar e acompanhar a evolução dos projetos.
-- **HTML:** estrutura de páginas, elementos fundamentais e inserção de mídias.
+- **HTML:** estrutura semântica, formatação de texto, mídias, formulários, links, listas e tabelas.
 - **SEO:** boas práticas para deixar as páginas mais bem posicionadas e acessíveis para buscadores.
 - **CSS:** estilização com cores e tipografia, além de layout com Box Model e Flexbox.
 - **JavaScript:** sintaxe, variáveis e estruturas de controle.
@@ -63,7 +70,11 @@ WebDesignAulasRep/
 ├── Aula 1 - Início/
 ├── Aula 2 - Intro e Versionamento/
 ├── Aula 3 - Fundamentos HTML/
+│   ├── index.html
+│   └── style.css
 ├── Aula 4 - Mídias HTML/
+│   ├── index.html
+│   └── style.css
 ├── Aula 5 - SEO HTML/
 ├── Aula 6 - CSS Design Cor, Letra, Básico/
 ├── Aula 7 - CSS Box e Flexbox/
@@ -75,27 +86,13 @@ WebDesignAulasRep/
 
 ## 🚀 Como usar
 
-Não é preciso instalar nada para ver os projetos de HTML, CSS e JavaScript.
-
 1. Clone o repositório:
 
    ```bash
    git clone https://github.com/marks2709/WebDesignAulasRep.git
    ```
 
-2. Entre na pasta do projeto:
-
-   ```bash
-   cd WebDesignAulasRep
-   ```
-
-3. Abra a pasta da aula que quiser e dê dois cliques no arquivo `.html` para visualizá-lo no navegador.
-
----
-
-## 🔄 Atualizações
-
-O repositório é atualizado conforme o semestre avança, com uma nova pasta a cada aula.
+2. Abra a pasta da aula que quiser. Nas aulas com projeto de página web, como as Aulas 3 e 4, dê dois cliques no arquivo `index.html` para vê-lo no navegador.
 
 ---
 
