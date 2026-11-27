@@ -1,0 +1,22 @@
+O SEO (Search Engine Optimization) reúne técnicas para melhorar o posicionamento orgânico de um site nos buscadores sem depender só de 
+anúncio pago, que acaba assim que a verba termina. O caminho passa por entender o que os usuários buscam, planejar conteúdo relevante 
+e deixar o site rápido, bem estruturado e organizado.
+
+No funcionamento dos buscadores, o crawling é quando os robôs percorrem a web atrás de páginas novas ou atualizadas, e a indexação 
+é quando o conteúdo é analisado e catalogado por tema. Para ajudar nisso, vale enviar sitemap, priorizar a home bem conectada às demais
+páginas e evitar indexar resultados internos de busca ou usar `noindex, nofollow` quando não for pra indexar. Entre os fatores de 
+ranqueamento entram arquitetura, autoridade, HTTPS/SSL, conteúdo original, palavra-chave no título, responsividade, URLs amigáveis
+e velocidade, sendo o PageRank uma métrica clássica ligada à qualidade e quantidade de links que apontam para a página.
+
+Na parte prática de HTML, o `<head>` precisa de título único (perto de 60 caracteres), `meta description` clara 
+(até uns 155 caracteres), `canonical` contra conteúdo duplicado e `viewport` para mobile, além de favicon e manifest que ajudam no
+CTR. No corpo da página, `<html lang="...">`, tags semânticas e apenas um `<h1>` por página com hierarquia lógica até `<h6>` ajudam 
+tanto robôs quanto acessibilidade, assim como links descritivos, `breadcrumbs` em lista ordenada, 
+`alt` descritivo com `width`, `height` e `loading="lazy"` nas imagens, dados estruturados em JSON-LD (`schema.org`), `hreflang` 
+para idiomas e foco/contraste acessíveis.
+
+Pontos principais para revisar:
+
+- Processo dos buscadores: crawling (descoberta via robôs e sitemap) e indexação (análise e organização do conteúdo)
+- Head e estrutura HTML: `title`, `meta description`, `canonical`, `viewport`, `lang`, semântica e hierarquia de headings (`H1`–`H6`)
+- Conteúdo, links e mídias: links descritivos, breadcrumbs, `alt` + dimensões em imagens, JSON-LD para rich results e acessibilidade
