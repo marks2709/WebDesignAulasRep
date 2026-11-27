@@ -1,0 +1,24 @@
+JavaScript roda no navegador do usuário (client side) para deixar as páginas dinâmicas e interativas, permitindo validar formulários, 
+mudar estilos, alterar conteúdo, lidar com eventos (como clique, blur ou scroll) e se comunicar com servidores. Pode ser colocado na 
+tag `<script>` no HTML, em arquivo externo via `<script src="...">` — o mais indicado em projetos maiores — ou em eventos direto nas 
+tags.
+
+A linguagem é case sensitive e não exige declarar variáveis no topo do arquivo. O `var` tem escopo de função 
+(ou global fora de função), enquanto o `let` tem escopo de bloco `{ }` e o `const` guarda valores constantes, com o JS identificando 
+tipos automaticamente (String, Number, Boolean, Undefined, Null, Object, Array, Symbol, BigInt), podendo checar com `typeof` e montar 
+textos com template literals usando crase e `${}`. Na lógica entram operadores aritméticos, de comparação (com `==` convertendo tipos 
+e `===` comparando valor e tipo), lógicos (`&&`, `||`, `!`) e de atribuição, além de condicionais (`if`, `else if`, `else` e ternário)
+e repetições (`for`, `while`, `do...while`, `break` e `continue`).
+
+Funções (tradicionais ou arrow functions) agrupam tarefas reutilizáveis com parâmetros e `return`, enquanto arrays guardam listas 
+acessadas por índice (com métodos como `forEach` e `filter`) e objetos reúnem propriedades e métodos (usando `this`). Para mexer na 
+tela, o DOM representa a estrutura da página em árvore e permite selecionar elementos (`getElementById`, `querySelector`, 
+`querySelectorAll`), escutar eventos (`addEventListener`) e alterar conteúdo, valores, classes e elementos (`textContent`, `value`, 
+`classList`, `createElement`, `appendChild`) — base para recursos como dark mode, voltar ao topo, efeito de digitação e modal, além de
+conceitos como o Virtual DOM.
+
+Pontos principais da aula:
+
+- Sintaxe e dados: `var`, `let`, `const`, `typeof`, operadores (`===`, `&&`, `||`, etc.), `if/else`, `for/while` e 
+funções/arrays/objetos
+- Manipulação do DOM: `querySelector`, `addEventListener`, `textContent`, `value`, `classList`, `createElement` e `appendChild`
