@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 24px 48px;
+  line-height: 1.4;
+}
+
+.centro {
+  text-align: center;
+}
+
+.esquerda {
+  text-align: left;
+}
+
+.direita {
+  text-align: right;
+}
+
+.center {
+  text-align: center;
+}
+
+.sublinhado {
+  text-decoration: underline;
+}
+
+.riscado {
+  text-decoration: line-through;
+}
+
+.justificado {
+  text-align: justify;
+}
+
+#rodape {
+  text-align: center;
+  color: #555;
+  font-size: 0.85em;
+}
