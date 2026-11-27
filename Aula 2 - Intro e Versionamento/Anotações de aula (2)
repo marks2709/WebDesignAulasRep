@@ -1,0 +1,24 @@
+Web design envolve criar sites que funcionem bem, sejam fáceis de usar e acessíveis para qualquer pessoa, indo além da aparência. 
+Na prática, o design visual cuida da estética (cores, tipografia, imagens e layout), 
+a UX foca na experiência e na clareza da navegação sem gerar frustração, a UI trata dos 
+elementos interativos (botões, menus, formulários) e a responsividade garante adaptação a diferentes telas. 
+Também entram a acessibilidade para pessoas com deficiência e princípios de composição como equilíbrio, contraste, proximidade, 
+repetição e hierarquia visual.
+
+No desenvolvimento web base, o HTML estrutura o conteúdo da página (títulos, parágrafos, botões, imagens e links), 
+o CSS define o estilo por meio de seletores e propriedades (cores, fontes, margens e hover) e o JavaScript adiciona interatividade e 
+dinamismo manipulando elementos e reagindo a ações do usuário.
+
+Trabalhar sem versionamento causa problemas como duplicação de arquivos sem contexto, conflitos quando mais de uma pessoa edita o 
+mesmo arquivo, perda de código e falta de histórico sobre o que mudou. O versionamento atribui identificadores às versões 
+(numéricos ou por data), registra alterações e facilita colaboração, auditoria e recuperação de estados anteriores. 
+No versionamento semântico (MAJOR.MINOR.PATCH), o primeiro número indica mudanças incompatíveis, o segundo novas funcionalidades 
+compatíveis e o terceiro correções de bugs.
+
+Sobre Git, fluxo de trabalho e publicação:
+
+- Instalar o Git, verificar com git --version e configurar user.name e user.email no ambiente
+- Criar a pasta do projeto com index.html, style.css e script.js, iniciar o repositório no VS Code e registrar alterações via commit
+- Publicar a branch no GitHub e conferir se os arquivos aparecem no repositório remoto
+- Utilizar tags (leves ou anotadas) com git tag e git push origin para marcar versões estáveis ou entregas importantes
+- Fazer o deploy para colocar a aplicação em produção e usar plataformas como a Vercel para integração com Git e deploys automáticos
