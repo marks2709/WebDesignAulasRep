@@ -1,0 +1,19 @@
+A gestão de projetos web ajuda a evitar falhas comuns quando o projeto cresce, como tarefas esquecidas, requisitos confusos, 
+retrabalho, conflitos no Git, atrasos e dificuldade de acompanhar o andamento. Com organização, backlog priorizado e frameworks ágeis 
+como o Scrum, o desenvolvimento front-end ganha entregas incrementais, responsabilidades claras, adaptação contínua e menos retrabalho.
+
+No CSS, o Box Model representa cada elemento HTML como uma caixa composta por content (área do conteúdo, como texto ou imagem), 
+padding (espaçamento interno entre o conteúdo e a borda), border (linha que envolve padding e conteúdo) e margin 
+(espaçamento externo que afasta o elemento de outros). Aplicar bem esses valores ajuda a controlar dimensões, evitar sobreposição, 
+criar layouts mais previsíveis e facilitar a adaptação entre telas.
+
+Já o Flexbox organiza elementos em uma dimensão (linha ou coluna) com mais flexibilidade e menos posicionamentos manuais, permitindo 
+alinhar e distribuir espaços de forma responsiva junto com a meta tag viewport.
+
+Principais propriedades e pontos da aula:
+
+- Box Model: content, padding, border, margin e width/height
+- Flexbox: flex-direction (row, column, row-reverse, column-reverse), justify-content (flex-start, center, flex-end, space-between, 
+space-around, space-evenly), align-items (flex-start, center, flex-end, stretch, baseline), align-content, flex-wrap (nowrap, wrap, 
+wrap-reverse) e gap
+- Responsividade: adaptação entre celular, tablet e desktop usando viewport e layouts flexíveis
