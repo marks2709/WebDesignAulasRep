@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aula 04 - Mídias em HTML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Aula 04 - Mídias em HTML</h1>
+  </header>
+
+  <main>
+    <section id="imagens">
+      <h2>Imagens</h2>
+      <p><img src="inserir-imagem-1-aqui.png" alt="Imagem 1"></p>
+      <p><img src="inserir-imagem-2-aqui.png" alt="Imagem 2" width="100" height="100"></p>
+      <p><img src="inserir-imagem-3-aqui.png" alt="Imagem 3" height="200"></p>
+    </section>
+
+    <section id="video">
+      <h2>Vídeo</h2>
+      <video src="inserir-video-aqui.mp4" controls width="240" poster="inserir-poster-aqui.png"></video>
+    </section>
+
+    <section id="audio">
+      <h2>Áudio</h2>
+      <audio controls>
+        <source src="inserir-audio-aqui.mp3" type="audio/mpeg">
+        <source src="inserir-audio-aqui.ogg" type="audio/ogg">
+        Seu navegador não suporta áudio.
+      </audio>
+    </section>
+
+    <section id="formulario">
+      <h2>Formulário</h2>
+      <form action="#" method="get">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" cols="20"></textarea><br><br>
+        <input type="submit" value="Enviar">
+      </form>
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      <p><a href="https://www.google.com">Google</a></p>
+      <p><a href="https://www.google.com"><img src="inserir-imagem-link-aqui.png" alt="Google" width="100"></a></p>
+      <p><a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Google em nova aba</a></p>
+    </section>
+
+    <section id="listas">
+      <h2>Listas</h2>
+      <ol>
+        <li>Passo 1</li>
+        <li>Passo 2</li>
+        <li>Passo 3</li>
+      </ol>
+      <ul>
+        <li>Item A</li>
+        <li>Item B</li>
+        <li>Item C</li>
+      </ul>
+    </section>
+
+    <section id="tabelas">
+      <h2>Tabelas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Coluna 1</th>
+            <th>Coluna 2</th>
+            <th>Coluna 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Linha 1</td>
+            <td>Dado 1</td>
+            <td>Dado 2</td>
+          </tr>
+          <tr>
+            <td>Linha 2</td>
+            <td>Dado 3</td>
+            <td>Dado 4</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="identificadores">
+      <h2>Identificadores e Classes</h2>
+      <p id="introducao">Parágrafo com <strong>id</strong>, usado como texto introdutório da página.</p>
+      <p class="destaque">Parágrafo com classe "destaque".</p>
+      <p class="destaque">Outro parágrafo com a classe "destaque".</p>
+      <div class="conteiner">
+        <h3>Div Contêiner</h3>
+        <p>Primeiro parágrafo dentro do contêiner.</p>
+        <p>Segundo parágrafo dentro do contêiner.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Exemplo didático de HTML</p>
+  </footer>
+</body>
+</html>
