@@ -1,6 +1,6 @@
 HTML é a linguagem de marcação que estrutura o conteúdo das páginas web, trabalhando junto com CSS (aparência) 
 e JavaScript (interatividade). A estrutura básica começa com o `<!DOCTYPE html>` e `<html lang="pt-BR">`, 
-dividindo-se no `<head>` (metadados, charset, título da aba e links de estilo) e no `<body>` (o que aparece na tela para o usuário). 
+dividindo-se no `<head>` (metadados, charset, título da aba e links de estilo) e em `<body>` (o que aparece na tela para o usuário). 
 
 Com o HTML5, ficou muito mais claro organizar o layout com tags semânticas no lugar de sair usando `div` para tudo.
 Os elementos são formados por tags com atributos que dão informações extras (como `href` em links ou `src` e `alt` em imagens), 
