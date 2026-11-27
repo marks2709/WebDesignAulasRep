@@ -1,0 +1,11 @@
+A ideia da matéria é juntar design visual e tecnologia web pra criar interfaces funcionais e estilizadas. No geral, o conteúdo vai passar por:
+
+Controle de versões (registrar mudanças, voltar atrás, trabalhar em equipe e usar branches)
+
+HTML básico e semântico (h1–h6, p, div, span, a, img, header, nav, main, article, section, aside, footer) e boas práticas de SEO (velocidade, mobile, conteúdo atualizado, sem texto em imagem, testar em navegadores)
+
+CSS e Box Model (separar estilo da estrutura; content, padding, border, margin) e responsividade (mobile-first, %, max-width: 100%, rem/em/vh/vw, viewport)
+
+JavaScript e eventos (interatividade, animações, AJAX, reagir a cliques, teclado, mouse e formulários)
+
+UX e prototipação (testar antes de codar; usabilidade, acessibilidade, hierarquia visual, consistência, feedback e eficiência)
